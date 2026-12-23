@@ -5,6 +5,11 @@ import { useEffect, useState } from 'react'
 
 const Footer = () => {
     const [hasAnimated, setHasAnimated] = useState(false);
+    // Set in the browser: the page is built once, so a year rendered at build
+    // time goes stale and breaks hydration.
+    const [year, setYear] = useState<number | null>(null);
+
+    useEffect(() => setYear(new Date().getFullYear()), []);
 
     useEffect(() => {
         if (!hasAnimated) {
@@ -17,7 +22,7 @@ const Footer = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
                 <div className="flex flex-col md:flex-row items-center justify-between">
                     <div className="text-center md:text-left mb-4 md:mb-0">
-                        <p>&copy; {new Date().getFullYear()} Fatima Arshad. All rights reserved.</p>
+                        <p>&copy; {year} Fatima Arshad. All rights reserved.</p>
                     </div>
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
