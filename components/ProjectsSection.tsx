@@ -8,7 +8,6 @@ const projects = [
         description: 'A comprehensive dental practice management application. Features include patient records, appointment scheduling, billing, and secure communication. Built as a modern web app for dental professionals. My role: PERN Stack Developer (React, Node.js, Express, PostgreSQL, EmailJS).',
         tech: ['PostgreSQL', 'Express', 'React', 'Node.js', 'EmailJS'],
         image: "/assets/molar.png",
-        liveUrl: 'https://app.molarlabs.com/login',
         year: '2024',
         category: 'Full Stack'
     },
@@ -37,7 +36,6 @@ const projects = [
         description: 'Business portfolio website built with Next.js, integrated with Notion for content management, and enhanced with Framer Motion animations for a dynamic user experience.',
         tech: ['Next.js', 'Notion', 'Framer Motion', 'React', 'Firebase', 'Redux', 'Chart.js'],
         image: "/assets/427shots_so.png",
-        githubUrl: 'https://github.com/Fatimaarshad10/NextJS-Portfolio-',
         year: '2024',
         category: 'Frontend'
     },
@@ -46,7 +44,6 @@ const projects = [
         description: 'Event management system with robust scheduling features. Backend managed using Node.js, Express, Socket.io, and PostgreSQL to handle real-time events and user interactions.',
         tech: ['Node.js', 'Express', 'Socket.io', 'PostgreSQL'],
         image: "/assets/Let's_play.png",
-        githubUrl: 'https://github.com/NaxtechGit/Event-Management-System-Backend-',
         year: '2024',
         category: 'Full Stack'
     },
@@ -55,7 +52,6 @@ const projects = [
         description: 'Job management system featuring a QR scanner and advanced search algorithms. Utilizes Redis, AWS Lambda, OpenAI, and Node.js for fast, intelligent job matching and management.',
         tech: ['Node.js', 'AWS Lambda', 'Redis', 'OpenAI', 'QR Scanner'],
         image: "/assets/profiler_01.png",
-        liveUrl: 'https://dtkcfwfq66241.cloudfront.net/',
         year: '2024',
         category: 'Backend developer'
     },
@@ -86,7 +82,6 @@ const ProjectsSection = () => {
                             image={project.image}
                             technologies={project.tech}
                             liveUrl={project.liveUrl}
-                            githubUrl={project.githubUrl}
                             featured={index === 0}
                         />
                     ))}
